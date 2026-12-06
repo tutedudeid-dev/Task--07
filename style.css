@@ -1,0 +1,286 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    height: 9vh;
+    align-items: center;
+}
+
+.navbar>.me>li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+.logo{
+    position: absolute;
+    left: 20px;
+    display: block;
+}
+
+.logo>a{
+    font-size: 30px;
+    color: black;
+}
+
+.me{
+    display: flex; 
+    gap: 4vw; 
+    white-space: nowrap;
+}
+
+.me>li>a{
+    color: gray;
+    font-size:20px;
+}
+
+.username{
+    position: absolute;
+    right: 20px;
+    display: block;
+    border: 2px solid #0051ff;
+    height: 6.5vh;
+    width: 6vw;
+    text-align: center;
+    align-content: center;
+    font-size: 17px;
+    border-radius: 10px;
+    background-color:#113C98;    
+}
+
+.username>A{
+    color: white;
+}
+
+
+
+.container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.left{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    top: 150px;
+}
+
+
+
+.left>ul>.h2{
+    font-size: 40px;
+    text-align: justify;
+    align-content: flex-start;
+    position: relative;
+    left: 25vw;
+}
+
+.left>p{
+    text-align: justify;
+    width: 25vw;
+    font-size: 20px;
+    color: grey;
+    position: relative;
+    left: 25vw;
+}
+
+.sh1{
+    color: #0051ff;
+}
+
+
+.left>button{
+    position: relative;
+    left: 25vw;
+    height: 7vh;
+    width: 16vw;
+    border: 2px solid #2a63de;
+    background-color: #123d99;
+    color: white;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.right{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+@media screen and (min-width: 1024px) and (min-height: 600px) {
+    html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .logo {
+        left: 4%;
+    }
+
+    .logo>a {
+        font-size: 24px;
+    }
+
+    .me {
+        gap: 2vw;
+    }
+
+    .me>li>a {
+        font-size: 14px;
+    }
+
+    .username {
+        right: 4%;
+        width: auto;
+        min-width: 82px;
+        height: 40px;
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+    .container {
+        min-height: calc(100vh - 9vh);
+        align-items: center;
+        padding: 24px;
+    }
+
+    .left {
+        top: 0;
+        width: 50%;
+        height: auto;
+        padding-left: 2%;
+    }
+
+    .left>ul>.h2 {
+        left: 0;
+        font-size: 28px;
+    }
+
+    .left>p {
+        left: 0;
+        width: 95%;
+        font-size: 15px;
+    }
+
+    .left>button {
+        left: 0;
+        width: auto;
+        min-height: 44px;
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    .right {
+        width: 50%;
+        height: auto;
+        justify-content: center;
+    }
+
+    .right>img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    html, body {
+        height: auto;
+        min-height: 100%;
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        height: 70px;
+        justify-content: space-between;
+        padding: 0 16px;
+    }
+
+    .logo {
+        position: static;
+    }
+
+    .logo>a {
+        font-size: 24px;
+    }
+
+    .me {
+        display: none;
+    }
+
+    .username {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .container {
+        height: auto;
+        min-height: calc(100vh - 70px);
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 28px 20px;
+    }
+
+    .left {
+        position: static;
+        width: 100%;
+        height: auto;
+        align-items: flex-start;
+    }
+
+    .left>ul>.h2 {
+        left: 0;
+        font-size: clamp(26px, 7vw, 34px);
+    }
+
+    .left>p {
+        left: 0;
+        width: 100%;
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .left>button {
+        left: 0;
+        width: auto;
+        min-height: 44px;
+        margin-top: 8px;
+        padding: 0 20px;
+        font-size: 13px;
+    }
+
+    .right {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+
+    .right>img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+
